@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Фото коллекция - интерактивный прототип D-002</title>
+  <link rel="stylesheet" href="version-v5.css">
+  <script defer src="version-v5.js"></script>
+  <link rel="stylesheet" href="version-switch.css">
+  <script defer src="version-switch.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" aria-label="Навигация">
+      <div class="identity">
+        <div class="brand"><span class="brand-icon">▱</span><span>Фото коллекция</span></div>
+        <p>Семейный архив<br>и история нашей семьи</p>
+        <div class="mountain-decoration" aria-hidden="true"></div>
+      </div>
+      <nav id="main-nav" class="nav">
+        <button type="button" data-screen="photos" class="nav-link active"><span class="nav-icon">▣</span><span>Фотографии</span></button>
+        <button type="button" data-screen="memories" class="nav-link"><span class="nav-icon">◷</span><span>Воспоминания</span></button>
+        <button type="button" data-screen="albums" class="nav-link"><span class="nav-icon">▤</span><span>Альбомы</span></button>
+        <button type="button" data-screen="folders" class="nav-link"><span class="nav-icon">▢</span><span>Папки</span></button>
+        <button type="button" data-screen="people" class="nav-link"><span class="nav-icon">♙</span><span>Люди</span><span class="nav-status">Планируется</span></button>
+        <button type="button" data-screen="places" class="nav-link"><span class="nav-icon">⌖</span><span>Места</span><span class="nav-status">Планируется</span></button>
+        <div class="nav-divider"></div>
+        <button type="button" data-screen="sources" class="nav-link"><span class="nav-icon">▣</span><span>Источники</span></button>
+        <button type="button" data-screen="favorites" class="nav-link"><span class="nav-icon">♡</span><span>Избранное</span></button>
+        <button type="button" data-screen="archive" class="nav-link"><span class="nav-icon">▥</span><span>Архив</span><span class="nav-status">Планируется</span></button>
+      </nav>
+      <div class="sidebar-foot">
+        <button type="button" data-screen="settings" class="nav-link"><span class="nav-icon">⚙</span><span>Настройки</span></button>
+        <small>Интерактивный прототип D-002</small>
+      </div>
+    </aside>
+    <div class="main-frame">
+      <header class="appbar">
+        <div class="title-area"><h1 id="screen-title">Фотографии</h1><span id="screen-count" class="subtle"></span></div>
+        <div class="appbar-actions">
+          <button type="button" class="btn primary" data-action="add-photos">＋ Добавить фото</button>
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Поиск по имени, альбому, событию" aria-label="Поиск по демонстрационным данным"><kbd>Ctrl + F</kbd></label>
+          <button type="button" id="toggle-theme" class="icon-button" aria-label="Темная оболочка · будущий вариант" title="Темная оболочка · будущий вариант; рабочий просмотр темный">◐</button>
+          <button type="button" id="open-reference" class="icon-button" title="Показать утвержденный PNG-эталон" aria-label="Показать утвержденный PNG-эталон">▣</button>
+        </div>
+      </header>
+      <div class="demo-strip" role="note"><strong>Прототип</strong><span>Синтетические данные. Операции с файлами, источниками и облаком не выполняются.</span><button class="btn small" data-action="welcome">Первый запуск (демо)</button></div>
+      <div class="content-layout">
+        <main class="content" id="content" tabindex="-1"></main>
+        <aside id="inspector" class="inspector" aria-label="Сведения о фотографии"></aside>
+      </div>
+    </div>
+  </div>
+  <div id="overlay-root"></div>
+  <div id="dialog-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

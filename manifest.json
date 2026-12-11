@@ -1,0 +1,259 @@
+{
+  "prototype_version": "v10",
+  "archive_versions": "v1-v9",
+  "file_count": 42,
+  "files": [
+    {
+      "path": "dist/version-switch.css",
+      "size": 488,
+      "sha256": "a2ad9fa1ba70f3fa572b9cd5e052ad8bf3c4ef0246cf9dca5431709f96416150",
+      "git_sha": "d26c60a1548afde3971e1e10dd8cb14d2529be5c"
+    },
+    {
+      "path": "dist/app.js",
+      "size": 122548,
+      "sha256": "5c72468808aef02e0019d39fb7113afdcda091f2a206ff15458bd0054db42f23",
+      "git_sha": "a9d350ed3b0f719c3397c89d66c9371232bc44fc"
+    },
+    {
+      "path": "dist/version-v1.css",
+      "size": 17510,
+      "sha256": "b4affa85d4e8ec1ccec4d35a20c3d58c9a2d77ae5598dbc6fbf8aa9041bee336",
+      "git_sha": "2e47a991246a54a99c3392a76589ae486159bfc3"
+    },
+    {
+      "path": "dist/version-v7.html",
+      "size": 4556,
+      "sha256": "7836f782fdf47ab756ddc3684462c56220a817d37b59d0c8b28abf04eab07439",
+      "git_sha": "b0715aeea619f314df860223923735e4ed85d8ae"
+    },
+    {
+      "path": "dist/version-v5.js",
+      "size": 101957,
+      "sha256": "fed83295e7c0b4268292225731ccfaacd24a42d1bb44964fbb24d5843f70e55a",
+      "git_sha": "56bb9d5e5e52a1b8b9f4bc4395ae80b9ba111366"
+    },
+    {
+      "path": "dist/version-v6.html",
+      "size": 4556,
+      "sha256": "da8cc28c060a24ea84e12b977a1afaf0675ae9f8fabc93860a00a44420386177",
+      "git_sha": "9ccf51ae651148e9ebed43e73ffcb2afb6966413"
+    },
+    {
+      "path": "dist/version-v1.js",
+      "size": 50666,
+      "sha256": "8d963fa56b47e981104782fb07cfa97d16ec3267ba091b57cae29eec57216aec",
+      "git_sha": "6834db1d7a90a7068991c1d028859a10cf078cce"
+    },
+    {
+      "path": "dist/version-v3.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/version-v1.html",
+      "size": 4080,
+      "sha256": "1489b387ca0697c77121afbe991e60be805de7fb814a0ea34a05f53e8d3c6eeb",
+      "git_sha": "a6ff3019a1579d2fb0d615ace84ea7dfdf0cea28"
+    },
+    {
+      "path": "dist/version-v8.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/approved/05-folders.png",
+      "size": 1007629,
+      "sha256": "67ce55daddab41249a7509ae471bab209be19ac3b108e589196ea013e631bab3",
+      "git_sha": "a160b8b818c0ccf5a32f8aab1873d77d451e077e"
+    },
+    {
+      "path": "dist/approved/02-photo-viewer.png",
+      "size": 1825685,
+      "sha256": "b54679b2ab7f9c91e7dcaffa08c47d2b69a975047b0236cce15e2633fcdd7fa8",
+      "git_sha": "36223dbbd2261235e7c6223c62d6a978d783959b"
+    },
+    {
+      "path": "dist/approved/01-main-gallery.png",
+      "size": 2049211,
+      "sha256": "262af87b68a7ec512f70602bf84b0ce481bf5fbe9037eb105e443f5d1dac3636",
+      "git_sha": "57d2a2361814347bb1fa1485851cbdfebeb8e180"
+    },
+    {
+      "path": "dist/approved/03-slideshow.png",
+      "size": 2256312,
+      "sha256": "9df9021a3bf7e27d3aca84ca4adf7fed8e9b1725575079361a7f51eadda2e25f",
+      "git_sha": "ed361b55735d250738a4e614e92ab54bebfb1c43"
+    },
+    {
+      "path": "dist/approved/10-processing-and-backups.png",
+      "size": 1866690,
+      "sha256": "7f4dbb85ebfc6084c14335046ba15e396470ede6a2ee8f86c8afd05cc0b54b39",
+      "git_sha": "d6ba8d2ee99249645cede6959168fedde9f79dd0"
+    },
+    {
+      "path": "dist/approved/07-archive-overview.png",
+      "size": 1578056,
+      "sha256": "1c77a0ad0337b6e3d2b207d0de874d5495f8c44cd2e474a8e59be42531183270",
+      "git_sha": "062aa24da08b99aa066131ecd462347d919e79dd"
+    },
+    {
+      "path": "dist/approved/08-sources-and-import.png",
+      "size": 1866878,
+      "sha256": "9bee2939427bb72b9439d6d871235b4d2a363cfaaf2bf5334052109bfd96fb00",
+      "git_sha": "b9163ba577b326c140276ce6c6ca70f333b98297"
+    },
+    {
+      "path": "dist/approved/06-memories.png",
+      "size": 1012688,
+      "sha256": "1d381eb062478978926a2d0d68cd247b8ae8711e86195c5919e1529f61c7dd53",
+      "git_sha": "d43c5d118e938fcf66441008dc5916bbd2e6fe8d"
+    },
+    {
+      "path": "dist/approved/09-import-and-transfers.png",
+      "size": 1683515,
+      "sha256": "7ce49fefa5c91818ffef71068e543743196e23833ad30db4c31a8aa78a780a43",
+      "git_sha": "cbc22e4b713f149552b1c0d33f041b812e486e02"
+    },
+    {
+      "path": "dist/approved/04-albums.png",
+      "size": 981221,
+      "sha256": "f936146724ba38b6e7aee83140d79b887cec1561582a93a17e1c85cdeb9a319b",
+      "git_sha": "bdf59f572e3f9171f91a4c8a18508d0b18533f19"
+    },
+    {
+      "path": "dist/version-v9.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/version-v5.html",
+      "size": 4556,
+      "sha256": "79b763ad05457a3fab4ee0c1b4dc79aae9361aa4c24f4b270cab7ddfc4b241cf",
+      "git_sha": "64af09fe8e8897612f634bf4211022bb21972b31"
+    },
+    {
+      "path": "dist/version-v6.js",
+      "size": 102832,
+      "sha256": "a96af69030815770ec995db1d49bfc09d1ff8a6bda4bf65a44e7c81ad075c941",
+      "git_sha": "9d612bbb1d2741f53e993556eb9b6aa35954dda8"
+    },
+    {
+      "path": "dist/version-v8.js",
+      "size": 102832,
+      "sha256": "a96af69030815770ec995db1d49bfc09d1ff8a6bda4bf65a44e7c81ad075c941",
+      "git_sha": "9d612bbb1d2741f53e993556eb9b6aa35954dda8"
+    },
+    {
+      "path": "dist/version-v2.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/version-v2.html",
+      "size": 4432,
+      "sha256": "47a57e64addb77c4f9e36e53e15fe3077726c589e8dbe83bf7a18af914b74b5b",
+      "git_sha": "870272b5a32cd21a100cbb455c02f60e05394292"
+    },
+    {
+      "path": "dist/version-v7.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/index.html",
+      "size": 4572,
+      "sha256": "5599fac3cdd9cb9d3ef9b33aa05d9bba192b5932e32b7c5c5e4d703659b61669",
+      "git_sha": "abe50946a0479700434c2a6fd7c8137668161770"
+    },
+    {
+      "path": "dist/version-v2.js",
+      "size": 90373,
+      "sha256": "39636022d2cc97e4069bb25ca8e03e55a283b6f65ed1f3e7ef2526b60e8ee5de",
+      "git_sha": "b6e1529c3e90bee2d5d95d39356e3cc9ce8e61f1"
+    },
+    {
+      "path": "dist/version-v3.js",
+      "size": 93307,
+      "sha256": "9027eacc4ebf710ab1020e3a43a4c9af964713715ba03925d3eb012ad1a250e9",
+      "git_sha": "2e680e57391079fba61d18df08fc2f85ec82d1d3"
+    },
+    {
+      "path": "dist/version-v3.html",
+      "size": 4432,
+      "sha256": "81410baf69959694ac04c3f6013be68f86c11dff979850c25e5d8432a6aeeae2",
+      "git_sha": "1279cdadc92959f3ab95fb44c1f1b81adc9d9a67"
+    },
+    {
+      "path": "dist/version-v5.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/version-v9.js",
+      "size": 113348,
+      "sha256": "dd14b0ddb9d6f615d64ec29b935bb4cc6da1e063c69caea157870c0267f602ef",
+      "git_sha": "8287df3c430847150fe942b01abbfe5ea22c4898"
+    },
+    {
+      "path": "dist/version-v4.js",
+      "size": 99449,
+      "sha256": "783ab9ade216e0e2d25cf36fc9e03cbda7968f2ac8ab6940b0acb4205b547bf5",
+      "git_sha": "4bda9e39d039c42086c3410583c153dbb95442c3"
+    },
+    {
+      "path": "dist/styles.css",
+      "size": 21219,
+      "sha256": "28b83fe35514ba7639101be4ce171c12890e162285a35a04026799d8dae3b06a",
+      "git_sha": "31eacd03bf5b150cd65b94bbcbacd53b7d9cabd4"
+    },
+    {
+      "path": "dist/version-v4.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/version-v6.css",
+      "size": 18933,
+      "sha256": "92b7dda8bc5805788a6742c8060fe39979ae91e8d29d5c479ad33062a12ac4de",
+      "git_sha": "d70ca1bc722fd0e60ceb0d52127e8525017a14a8"
+    },
+    {
+      "path": "dist/version-v7.js",
+      "size": 102832,
+      "sha256": "a96af69030815770ec995db1d49bfc09d1ff8a6bda4bf65a44e7c81ad075c941",
+      "git_sha": "9d612bbb1d2741f53e993556eb9b6aa35954dda8"
+    },
+    {
+      "path": "dist/version-switch.js",
+      "size": 1088,
+      "sha256": "c7bd52874d85bdd1dea9a84a0950d99cb04da0b6391cf797dbd45eeafb3a12a7",
+      "git_sha": "ca6df8563b23e7935c4ec2b50f99cb8806d74f0a"
+    },
+    {
+      "path": "dist/version-v4.html",
+      "size": 4556,
+      "sha256": "dbde31cd7e00a2f487f349567813c32f2413cf60425d235dd13d281bbbf1f8c7",
+      "git_sha": "a2456414d80593d82d3f117be8e1f7ffe0ebfd5f"
+    },
+    {
+      "path": "dist/version-v9.html",
+      "size": 4582,
+      "sha256": "5439db84f38ba8b8a0f5f2a63e7a858f883b55cc942fce2bfc816f9d8b7ef525",
+      "git_sha": "b76bc0aaaa225d77a0c29b97881cb0a50a255488"
+    },
+    {
+      "path": "dist/version-v8.html",
+      "size": 4556,
+      "sha256": "b22118d5527eef9768b12b7729506811d1358dde2c8ab884b97028e00e0690e0",
+      "git_sha": "78393ef717c5ed27cde830008bb49bd4c92c5efb"
+    }
+  ]
+}
